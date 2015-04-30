@@ -13,10 +13,10 @@ The UI should work smoothly in all screen sizes
 
 - Whenever a form is shown, the first (or the most appropriate) field in the form should be auto-focused
 
-- Whenever a confirmation modal is shown, the focus should be on the safer option (the primary button in most cases, except when the action has irreversible changes)
+- Whenever a confirmation modal is shown, the focus should be on the safer option (the primary button in most cases, except when the action is very serious/irreversible)
 
-- Whenever a new UI element is shown
-  - the first (or the most appropriate) focusable element in the UI should be auto-focused, especially in forms & modals
+- Whenever a new UI element is shown, the first (or the most appropriate) focusable element (if any) in the UI should be auto-focused
+  Ex: dropdowns which have input elements, like the "Filter by Openings" dropdown in reports page.
 
 ### Submitting forms from textatrea
 - Pressing Ctrl+Enter from any `textarea` should submit the corresponding form
