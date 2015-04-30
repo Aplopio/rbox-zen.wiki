@@ -1,5 +1,3 @@
-# UI Guidelines
-
 ## Disabling vs hiding elements
 When a particular action is not available or is irrelevant in a given scenario,
 - disable the element
