@@ -21,6 +21,17 @@ The UI should work smoothly in all screen sizes
 ### Submitting forms from textatrea
 - Pressing Ctrl+Enter from any `textarea` should submit the corresponding form
 
+### Formatting date/time values
+- A date/time value representing a point-in-time action in the past should be of the format `x <unit>s ago`.
+
+  Ex: `a few seconds ago`, `20 minutes ago`, `17 hours ago`, `2 days ago`, `6 months ago`, `a year ago`
+
+  :bulb: Use [*moment*'s `fromNow`](http://momentjs.com/docs/#/displaying/fromnow/).
+
+- When a formatted date/time value is hovered on, the complete date-time value must be shown as a tooltip, in the format of `Sat, May 2, 2015 at 5.15 PM`.
+
+- Once a relative date value (like `5 minutes ago`) is rendered, the value should update itself as time passes, if the page is kept open.
+
 ## Disabling vs hiding elements
 When a particular action is not available or is irrelevant in a given scenario,
 - disable the element
