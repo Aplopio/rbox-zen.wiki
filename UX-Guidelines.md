@@ -31,6 +31,7 @@ The UI should work smoothly in all screen sizes
 - When a formatted date/time value is hovered on, the complete date-time value must be shown as a tooltip, in the format of `Sat, May 2, 2015 at 5.15 PM`.
 
 - Once a relative date value (like `5 minutes ago`) is rendered, the value should update itself as time passes, if the page is kept open.
+  React component to do the same: [react-log-time](https://github.com/vikynandha/react-log-time)
 
 ## Disabling vs hiding elements
 When a particular action is not available or is irrelevant in a given scenario,
