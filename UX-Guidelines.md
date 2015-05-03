@@ -39,4 +39,4 @@ When a particular action is not available or is irrelevant in a given scenario,
 - disable the element
 - show a tooltip on hover, explaining why it's disabled
 
-Hiding the element in this cases would confuse the users. [More detailed explanation here](http://ux.stackexchange.com/a/12761)
+Don't hide it completely. If an element is present in some scenarios and not in others, it would confuse the users. [More detailed explanation here](http://ux.stackexchange.com/a/12761)
