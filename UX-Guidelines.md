@@ -18,8 +18,9 @@ The UI should work smoothly in all screen sizes
 - Whenever a new UI element is shown, the first (or the most appropriate) focusable element (if any) in the UI should be auto-focused
   Ex: dropdowns which have input elements, like the "Filter by Openings" dropdown in reports page.
 
-### Submitting forms from textatrea
+### Textarea
 - Pressing Ctrl+Enter from any `textarea` should submit the corresponding form
+- Textareas can auto-grow when the content exceeds, in appropriate places. Could use http://www.jacklmoore.com/autosize/
 
 ### Formatting date/time values
 - A date/time value representing a point-in-time action in the past should be of the format `x <unit>s ago`.
