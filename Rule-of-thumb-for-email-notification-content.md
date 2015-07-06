@@ -1,8 +1,6 @@
-We recently made a UX choice (not implemented yet) about the way recruiterbox email notifications are designed, especially the content. I think it'd be useful for everyone to understand the thought process behind it.
-
 Broadly, there are two approaches to email notification content:
 1) As if the system is telling the recipient about an action some other user did (what most systems do)
-2) As if the user who did the action is telling the recipient (ex: github)
+2) As if the user who did the action herself is telling the recipient (ex: github comments)
 
 Rbox emails have been following #1 mostly, though the sender name was being set to the user who did the action.
 
