@@ -25,6 +25,8 @@ Both of these approaches have pros and cons:
 - The subject line would be generic; user can't decide the importance as quickly
 - The content has to be rephrased to sound like from the perspective of the user who did the action.
 
+## Conclusion
+
 However, the cons of approach 2 can be handled, or not so serious as that of approach 1. So deciding to follow approach 2 going forward.
 
 This also means, the header and footer of the email template have to be made subtler or removed.
