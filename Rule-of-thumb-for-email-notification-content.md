@@ -8,7 +8,7 @@ From: Recruiterbox <info@recruiterbox.com>
 Subject: New comment on Skype Interview with Robert Angier
 Body:
 
-John just commented on "Skype Interview with Robert Angier":
+John Cutter just commented on "Skype Interview with Robert Angier":
 +----------------------------------------------------------+
 | Blah blah blah...                                        |
 |----------------------------------------------------------+
@@ -18,7 +18,7 @@ John just commented on "Skype Interview with Robert Angier":
 
 Example:
 ```
-From: John <info@recruiterbox.com>
+From: John Cutter <info@recruiterbox.com>
 Subject: Skype Interview with Robert Angier
 Body:
 
