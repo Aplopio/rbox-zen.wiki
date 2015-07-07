@@ -11,7 +11,7 @@ Body:
 John Cutter just commented on "Skype Interview with Robert Angier":
 +----------------------------------------------------------+
 | Blah blah blah...                                        |
-|----------------------------------------------------------+
++----------------------------------------------------------+
 ```
 
 **Approach 2:** As if the user who did the action herself is telling the recipient (ex: github comments)
@@ -24,7 +24,7 @@ Body:
 
 +----------------------------------------------------------+
 | Blah blah blah...                                        |
-|----------------------------------------------------------+
++----------------------------------------------------------+
 ```
 
 
@@ -38,7 +38,7 @@ Both of these approaches have pros and cons:
 
 ### Cons
 - Notifications about the same object (ex: interviews) fragmented across multiple email threads
-- The context of the notification (like previous comments, etc) have to be manually included in the email content (like we have been doing until now)
+- The context of the notification (like previous comments, etc) has to be manually included in the email content (like we have been doing until now)
 
 ## Approach 2
 ### Pros
@@ -53,4 +53,4 @@ Both of these approaches have pros and cons:
 
 However, the cons of approach 2 can be handled, or not so serious as that of approach 1. So deciding to follow approach 2 going forward.
 
-This also means, the header and footer of the email template have to be made subtler or removed.
+This also means, the header and footer of the email template (rbox logo, write-to-support link, etc) have to be made subtler or removed.
