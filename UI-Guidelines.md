@@ -46,12 +46,3 @@ Don't hide it completely. If an element is present in some scenarios and not in 
 - In other in-page forms, keep them left-aligned.
 
 [Related discussion with Girish, viky and Anenth](https://github.com/Aplopio/recruiterbox/issues/10133)
-
-## A business object should LOOK the same everywhere
-
-Most people remember things visually. A user should be able to identify a particular type of object no matter where it is.
-
-Examples:
-
-- I should be able to spot an interview whether it is embedded in a candidate profile, listed in calendar, or rendered inside email. It should look the same everywhere.
-- Whenever I have to select an opening from a dropdown, the list should look the same
