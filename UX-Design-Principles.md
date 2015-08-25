@@ -4,7 +4,8 @@ Being smart doesn't mean making decisions for the user. There is a thin line of 
 
 Related blog post: http://inside.recruiterbox.com/magic-vs-delight-zen-is-in-the-balance/
 
-## Provide most reasonable defaults, but don't restrict to that
+## Provide good defaults, but allow overrides
+
 Especially for repeated actions, you should provide a default behavior based on the stock use case. But understand that not all users are same and respect their choices. Provide ways to override the default behavior without cluttering the interface for stock usecases.
 
 ## Do not introduce artefacts unless absolutely necessary
@@ -14,7 +15,7 @@ Do not introduce new artefacts, unless absolutely necessary. If you think it's a
 
 ![The trick isn't adding stuff. It's taking away](http://images.webdesignbooth.com/inspiring-office-artwork/the-trick-isnt-adding-stuff-its-taking-away.jpg)
 
-## Make a business object LOOK the same everywhere
+## A business object should LOOK the same everywhere
 
 Most people remember things visually. A user should be able to identify a particular type of object no matter where it is.
 
