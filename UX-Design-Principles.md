@@ -1,4 +1,4 @@
-## No surprises
+## No magic please
 
 Being smart doesn't mean making decisions for the user. There is a thin line of difference between smart and magical. It's good to suggest things to user, but when the app does the things automatically it would come out as magical in the best case, intrusive in others.
 
@@ -15,7 +15,7 @@ Do not introduce new artefacts, unless absolutely necessary. If you think it's a
 
 ![The trick isn't adding stuff. It's taking away](http://images.webdesignbooth.com/inspiring-office-artwork/the-trick-isnt-adding-stuff-its-taking-away.jpg)
 
-## A business object should LOOK the same everywhere
+## Use consistent visual cues for easy recall
 
 Most people remember things visually. A user should be able to identify a particular type of object no matter where it is.
 
