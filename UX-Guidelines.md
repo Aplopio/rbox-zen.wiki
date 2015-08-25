@@ -40,3 +40,9 @@ When a particular action is not available or is irrelevant in a given scenario,
 - show a tooltip on hover, explaining why it's disabled
 
 Don't hide it completely. If an element is present in some scenarios and not in others, it would confuse the users. [More detailed explanation here](http://ux.stackexchange.com/a/12761)
+
+## Alignment of buttons
+- In a modal or in any UI which is clearly demarcated from the rest of the page (ex: popovers, Bootstrap-style dropdowns), keep the buttons right aligned, with the most primary action at the right edge and the cancel or secondary action to the left of it.
+- In other in-page forms, keep them left-aligned.
+
+[Related discussion with Girish, viky and Anenth](https://github.com/Aplopio/recruiterbox/issues/10133)
