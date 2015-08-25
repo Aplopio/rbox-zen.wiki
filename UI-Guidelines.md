@@ -19,7 +19,7 @@ The UI should work smoothly in all screen sizes
   Ex: dropdowns which have input elements, like the "Filter by Openings" dropdown in reports page.
 
 ### Textarea
-- Pressing Ctrl+Enter from any `textarea` should submit the corresponding form
+- Pressing `Ctrl+Enter` from any `textarea` should submit the corresponding form
 - Textareas can auto-grow when the content exceeds, in appropriate places. Could use http://www.jacklmoore.com/autosize/
 
 ### Formatting date/time values
