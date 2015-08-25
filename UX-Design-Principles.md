@@ -8,7 +8,7 @@ Related blog post: http://inside.recruiterbox.com/magic-vs-delight-zen-is-in-the
 
 Especially for repeated actions, you should provide a default behavior based on the stock use case. But understand that not all users are same and respect their choices. Provide ways to override the default behavior without cluttering the interface for stock use-cases.
 
-## Do not introduce artefacts unless absolutely necessary
+## No new artefacts unless absolutely necessary
 If a functionality requires the user to understand new UI artefacts, new concepts or a new way of doing things, then users might choose not to use the feature and might find work-arounds.
 
 Do not introduce new artefacts, unless absolutely necessary. If you think it's absolutely necessary, validate it with other UX people.
