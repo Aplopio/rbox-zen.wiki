@@ -1,3 +1,5 @@
+:construction: The document is evolving at https://docs.google.com/a/recruiterbox.com/document/d/1nlD8HU82oFDSxnVbz7YTCpb80meVENWdJneKswKSiw4/edit?usp=sharing (private to Recruiterbox employees). Once stable, it will be updated here.
+
 ## No magic please
 
 Being smart doesn't mean making decisions for the user. There is a thin line of difference between smart and magical. It's good to suggest things to user, but when the app does the things automatically it would come out as magical in the best case, intrusive in others.
