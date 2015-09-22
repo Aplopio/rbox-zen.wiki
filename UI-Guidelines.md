@@ -2,7 +2,7 @@ This page attempts to establish the rules of thumb, that can be used for any UI 
 
 ## Checklist for a good UI
 
-*Note:* Items marked with :construction: are not currently being followed in Recruiterbox. We should incorporate them ASAP.
+*Note:* Items marked with :construction: are currently not followed in Recruiterbox. We should incorporate them ASAP.
 
 ### Responsive design
 The UI should work smoothly in all screen sizes
