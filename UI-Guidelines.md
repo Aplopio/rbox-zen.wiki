@@ -19,19 +19,19 @@ The UI should work smoothly in all screen sizes
   Ex: dropdowns which have input elements, like the "Filter by Openings" dropdown in reports page.
 
 ### Textarea
-- Pressing `Ctrl+Enter` from any `textarea` should submit the corresponding form
-- Textareas can auto-grow when the content exceeds, in appropriate places. Could use http://www.jacklmoore.com/autosize/
+- [x] Pressing `Ctrl+Enter` from any `textarea` should submit the corresponding form
+- [ ] Textareas can auto-grow when the content exceeds, in appropriate places. Could use http://www.jacklmoore.com/autosize/
 
 ### Formatting date/time values
-- A date/time value representing a point-in-time action in the past should be of the format `x <unit>s ago`.
+- [x] A date/time value representing a point-in-time action in the past should be of the format `x <unit>s ago`.
 
   Ex: `a few seconds ago`, `20 minutes ago`, `17 hours ago`, `2 days ago`, `6 months ago`, `a year ago`
 
   :bulb: Use [*moment*'s `fromNow`](http://momentjs.com/docs/#/displaying/fromnow/).
 
-- When a formatted date/time value is hovered on, the complete date-time value must be shown as a tooltip, in the format of `Sat, May 2, 2015 at 5.15 PM`.
+- [ ] When a formatted date/time value is hovered on, the complete date-time value must be shown as a tooltip, in the format of `Sat, May 2, 2015 at 5.15 PM`.
 
-- Once a relative date value (like `5 minutes ago`) is rendered, the value should update itself as time passes, if the page is kept open.
+- [x] Once a relative date value (like `5 minutes ago`) is rendered, the value should update itself as time passes, if the page is kept open.
   React component to do the same: [react-log-time](https://github.com/vikynandha/react-log-time)
 
 ## Disabling vs hiding elements
@@ -42,7 +42,7 @@ When a particular action is not available or is irrelevant in a given scenario,
 Don't hide it completely. If an element is present in some scenarios and not in others, it would confuse the users. [More detailed explanation here](http://ux.stackexchange.com/a/12761)
 
 ## Alignment of buttons
-- In a modal or in any UI which is clearly demarcated from the rest of the page (ex: popovers, Bootstrap-style dropdowns), keep the buttons right aligned, with the most primary action at the right edge and the cancel or secondary action to the left of it.
-- In other in-page forms, keep them left-aligned.
+- [x] In a modal or in any UI which is clearly demarcated from the rest of the page (ex: popovers, Bootstrap-style dropdowns), keep the buttons right aligned, with the primary action at the right edge and the cancel or secondary action to the left of it.
+- [x] In other in-page forms, keep them left-aligned.
 
 [Related discussion with Girish, viky and Anenth](https://github.com/Aplopio/recruiterbox/issues/10133)
