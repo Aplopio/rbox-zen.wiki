@@ -23,7 +23,9 @@ The UI should work smoothly in all screen sizes
 
 ### Textarea
 - Pressing `Ctrl+Enter` from any `textarea` should submit the corresponding form
-- :construction: Textareas can auto-grow when the content exceeds, in appropriate places. Could use http://www.jacklmoore.com/autosize/ or https://github.com/mschipperheyn/react-growable-textarea
+- :construction: Textareas can auto-grow when the content exceeds, in appropriate places.
+  
+  Could use this [standalone lib](http://www.jacklmoore.com/autosize/) or these react components - [react-growable-textarea](https://github.com/mschipperheyn/react-growable-textarea), [react-textarea-autosize](https://github.com/andreypopp/react-textarea-autosize)
 
 ### Formatting date/time values
 - A date/time value representing a point-in-time action in the past should be of the format `x <unit>s ago`.
