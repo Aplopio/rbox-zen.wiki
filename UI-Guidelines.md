@@ -51,3 +51,7 @@ Don't hide it completely. If an element is present in some scenarios and not in 
 - In other in-page forms, keep them left-aligned.
 
 [Related discussion with Girish, viky and Anenth](https://github.com/Aplopio/recruiterbox/issues/10133)
+
+## Formatting text
+
+- Don't leave spaces before punctuations, except for some separators like hyphens. (Often repeated mistake).
