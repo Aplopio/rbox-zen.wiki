@@ -52,6 +52,8 @@ Don't hide it completely. If an element is present in some scenarios and not in 
 
 [Related discussion with Girish, viky and Anenth](https://github.com/Aplopio/recruiterbox/issues/10133)
 
+[Same conclusion reached independently by ux.stackexchange.com](http://ux.stackexchange.com/a/13539/21740)
+
 ## Formatting text
 
 - Don't leave spaces before punctuations, except for some separators like hyphens. (Often repeated mistake).
