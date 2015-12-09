@@ -1,14 +1,21 @@
 :construction: The document is evolving at https://docs.google.com/a/recruiterbox.com/document/d/1nlD8HU82oFDSxnVbz7YTCpb80meVENWdJneKswKSiw4/edit?usp=sharing (private to Recruiterbox employees). Once stable, it will be updated here.
 
-## No magic please
+## Being clear trumps being clever
 
-Being smart doesn't mean making decisions for the user. There is a thin line of difference between smart and magical. It's good to suggest things to user, but when the app does the things automatically it would come out as magical in the best case, intrusive in others.
+Users love automation as long they understand what's going on, and have a sense of control. When a product does something unexpected, it erodes my confidence in using the system.
 
 Related blog post: http://inside.recruiterbox.com/magic-vs-delight-zen-is-in-the-balance/
 
-## Provide good defaults, but allow overrides
+## Provide good defaults. Allow overrides (but not always)
 
-Especially for repeated actions, you should provide a default behavior based on the stock use case. But understand that not all users are same and respect their choices. Provide ways to override the default behavior without cluttering the interface for stock use-cases.
+You should provide a default behavior based on the stock use case, at least for repeated actions.
+
+However, deciding whether the user should be able to override it is tricky. There are two conflicting things to be considered:
+
+- Not all users are same, so you should provide ways to override the default behavior (without cluttering the interface for stock use-cases).
+- Don't make users make choices they don't care about.
+
+Whether or not a user would care about a choice depends on the particular business scenario and context. So balance these two appropriately. Defining different personas of your audience might help.
 
 ## No new artefacts unless absolutely necessary
 If a functionality requires the user to understand new UI artefacts, new concepts or a new way of doing things, then users might choose not to use the feature and might find work-arounds.
