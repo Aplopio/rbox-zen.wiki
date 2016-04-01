@@ -7,6 +7,15 @@ This page attempts to establish the rules of thumb, that can be used for any UI 
 ### Responsive design
 The UI should work smoothly in all screen sizes
 
+### Always have a loading state for user actions
+Any element that triggers any kind of update (submitting a form, deleting an object, etc) should have a loading state, unless it's a pure UI change that is really instantaneous.
+
+#### Loading state for submit buttons
+Disable the button and change text to present continuous form of the original text, followed by an ellipsis (`Save Changes` -> `Saving Changes...`)
+
+#### Loading state for deleting an item in a list
+The item should be faded with all interactions disabled and an overlaid loading indicator (typically a gif and a message saying "Deleting...")
+
 ### Retain focus on user actions
 - When an element is clicked, once the corresponding action is completed/canceled, the focus should be retained on the original element
 
