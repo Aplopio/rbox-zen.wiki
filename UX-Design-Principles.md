@@ -22,7 +22,7 @@ If a functionality requires the user to understand new UI artefacts, new concept
 
 Do not introduce new artefacts, unless absolutely necessary. If you think it's absolutely necessary, validate it with other UX people.
 
-![The trick isn't adding stuff. It's taking away](http://images.webdesignbooth.com/inspiring-office-artwork/the-trick-isnt-adding-stuff-its-taking-away.jpg)
+![The trick isn't adding stuff. It's taking away](http://ecx.images-amazon.com/images/I/713Dd%2BCr%2BAL._SL1100_.jpg)
 
 ## Use consistent visual cues for easy recall
 
